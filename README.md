@@ -21,7 +21,6 @@ Welcome to **RedSimit MultiTool**
 | 8   | 🐚 Reverse Shell Launcher| Clone and start a listener for your own reverse shell |
 | 99  | 🔧 Albanian Hacking Tool | Clone and run AHT tool from GitHub |
 | help| ❓ Help                  | Display available commands |
-| support |  Support Me       | Follow me and support development |
 | q   | ❌ Quit                  | Exit the tool |
 
 ---
@@ -65,17 +64,6 @@ This toolkit is built for:
 
     Gaining experience with reverse shells and port scanning
 
-🙌 Support Me
-
-If you found this project helpful, support me by following:
-
-    📸 Instagram: @Redsimit
-
-💬 Discord Server
-
-💻 GitHub Profile
-
-📦 My Other Projects
 ⚠️ Disclaimer
 
     I, the developer, am not responsible for any illegal use of this tool. This project is for educational and authorized penetration testing only. Always respect privacy and law.
