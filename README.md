@@ -1,73 +1,54 @@
+# RedSimit MultiTool
 
-# RedSimit MultiTool 🔧
+Simple terminal menu tool written in Python. Combines a few networking checks, OSINT stuff, some GUI automation, and a couple external tools into one script.
 
-Welcome to **RedSimit MultiTool**
+This is an old project, just kept it around.
 
-> ❗ **For educational use only.** Use responsibly and only on systems you own or have permission to test.
+## Features
 
----
+| ID | Module | What it does |
+|:---|:-------|:-------------|
+| 1 | Port Scanner | Scans ports on a target IP |
+| 2 | IP Geolocator | Basic location lookup for an IP |
+| 3 | OSINT + Update | Runs Sherlock + updates Kali packages |
+| 4 | Phone Caller (GUI) | Opens callmyphone.org and automates typing with screen coordinates |
+| 5 | Spam Bot | Types and sends text wherever your cursor is |
+| 6 | Zphisher | Clones and launches Zphisher |
+| 7 | CamPhish | Clones and launches CamPhish |
+| 8 | Reverse Shell Launcher | Clones and starts a reverse shell listener |
+| 99 | Albanian Hacking Tool | Clones and runs AHT |
+| help | Help | Shows available commands |
+| q | Quit | Exits |
 
-## 🚀 Features
-
-| ID  | Name                    | Description |
-|-----|-------------------------|-------------|
-| 1   | 🔍 Port Scanner          | Scan open/closed ports on a target IP |
-| 2   | 🌍 IP Geolocator         | Find approximate geolocation of an IP address |
-| 3   | 🕵️ OSINT + Update        | Sherlock username check + full Kali update |
-| 4   | ☎️ Phone Caller (GUI)     | Opens `callmyphone.org` and types the number |
-| 5   | 💬 Spam Bot              | Types and sends messages automatically using your cursor |
-| 6   | 🎣 Zphisher              | Clone and run the famous phishing toolkit |
-| 7   | 📸 CamPhish              | Fake webcam phishing simulation |
-| 8   | 🐚 Reverse Shell Launcher| Clone and start a listener for your own reverse shell |
-| 99  | 🔧 Albanian Hacking Tool | Clone and run AHT tool from GitHub |
-| help| ❓ Help                  | Display available commands |
-| q   | ❌ Quit                  | Exit the tool |
-
----
-
-## 🛠️ Requirements
-
-Make sure you have:
+## Requirements
 
 - Python 3.7+
-- Git
-- A Unix-like system (Kali Linux recommended)
-- Installed Python modules:
-  ```bash
-  pip install colorama pyautogui requests
+- git
+- Unix-like system (made for Kali)
+- Packages:
 
-🔧 Setup & Run
+```bash
+pip install colorama pyautogui requests
+```
 
+## Install & Run
+
+```bash
 git clone https://github.com/Simit6155/RedSimit-MultiTool.git
 cd RedSimit-MultiTool
 python3 main.py
+```
 
-⚙️ Notes on Usage
+## Notes
 
-    Spam Bot: Place your mouse cursor in the target input field (e.g., Discord, Notepad) and let it stay there. The bot will start typing and pressing Enter automatically.
+- **Spam Bot**: put your cursor in the input box before it starts typing
+- **Phone Caller**: don't move the mouse while it's running, it uses fixed coordinates
+- **External tools** (Zphisher, CamPhish, etc): the script just clones and runs them when you pick the option
 
-    Phone Caller: Do not move the mouse — it uses screen coordinates to click and type on callmyphone.org.
+## Disclaimer
 
-    Zphisher/CamPhish: These tools will be cloned and executed inside the script.
+Made for learning Python, basic networking/OSINT, and testing in your own lab. Only use this on systems you own or have permission to test. Don't do illegal shit.
 
-📚 Educational Purpose
+## License
 
-This toolkit is built for:
-
-    Practicing ethical hacking
-
-    Understanding tool automation with Python
-
-    Learning OSINT techniques
-
-    Simulating phishing environments (on your own devices)
-
-    Gaining experience with reverse shells and port scanning
-
-⚠️ Disclaimer
-
-    I, the developer, am not responsible for any illegal use of this tool. This project is for educational and authorized penetration testing only. Always respect privacy and law.
-
-✅ License
-
-This project is licensed under the MIT License. Feel free to fork, improve, and share.
+MIT
